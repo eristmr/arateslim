@@ -1,0 +1,94 @@
+#background-video {
+    width: 100vw;  
+    height: 100vh; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: -1; 
+    object-fit: cover; 
+}
+.header {
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    padding-right: 20px;
+    float: right;
+    box-shadow: 0px 5px 0 0 rgb(163, 3, 3);
+}
+.header a {
+    text-decoration: none;
+    color: black;
+}
+
+.menu {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    display: flex;
+    position: absolute;
+    flex-direction: row;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);    
+    gap: 20px;
+}
+.menu a {
+    text-decoration: none;
+    color: black;
+    }
+    .menu a:hover {
+        color: rgb(139, 0, 0);
+        }
+.profilresmi {
+    width: 250px;
+    height: 250px;
+    border-radius: 10%;
+    box-shadow: 4px 10px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+    display: block;
+    margin-top: 90px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.geributonu {
+    position: fixed; 
+    top: 20px;       
+    left: 30px;      
+    display: inline-block;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 1;
+    transition: transform 0.2s ease;
+    transform-origin: top left;
+    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.3);
+}
+
+.geributonu:hover {
+    transform: scale(1.1);
+    color: rgb(139, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+altmetin {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;   
+    font-size: 14px;
+    color: #888; 
+    text-align: center;   
+    
+}
